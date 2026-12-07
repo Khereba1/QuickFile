@@ -45,8 +45,9 @@ Kotlin + **Jetpack Compose Material 3**, single module `app`.
 | Piece | Version |
 | --- | --- |
 | Gradle | 8.7 (installed by the workflow, there is no wrapper in the repo) |
-| AGP | 8.5+ (the workflow's Gradle 8.7 build) |
-| Kotlin compose compiler extension | 1.5.14 |
+| AGP | 8.5.2 |
+| Kotlin | 1.9.24 |
+| Kotlin compose compiler extension | 1.5.14 (pinned for Kotlin 1.9.24) |
 | JDK | 17 |
 | Compose BOM | 2024.09.03 |
 | material-icons-core | from the BOM (only core icons; tool icons are emojis) |
